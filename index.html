@@ -36,7 +36,7 @@ article{padding:22px 3vw 60px}
 @media(max-width:900px){main{grid-template-columns:1fr}nav#nav{flex-direction:row;overflow-x:auto;position:static;max-height:none;padding:10px}nav#nav button{white-space:nowrap;flex:none}nav#nav span{display:none}}
 </style>
 <header>
-  <div><small>VJ CREATIVE ACADEMY / VOL.03 / v0.4</small><h1>MOTION DESIGN</h1><small>デザイナー・イラストレーターのためのVJ映像制作講座 — After Effects 2025 / Illustrator / Photoshop / Resolume</small></div>
+  <div><small>VJ CREATIVE ACADEMY / VOL.03 / v0.4.1</small><h1>MOTION DESIGN</h1><small>デザイナー・イラストレーターのためのVJ映像制作講座 — After Effects 2025 / Illustrator / Photoshop / Resolume</small></div>
   <div class="tools"><button id="lecture">講義モード</button><button id="full">全画面</button></div>
 </header>
 <main>
@@ -115,10 +115,10 @@ pre{background:#0b0d11;border:1px solid var(--line);border-radius:8px;padding:14
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid #2c2838}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:400}.stack td:empty{display:none}.keypad{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<script src="js/draw.js"></script>
-<script src="js/sims.js"></script>
-<script src="js/diagrams.js"></script>
-<script src="js/chapters.js"></script>
-<script src="js/app.js"></script>
+<script src="js/draw.js?v=0.4.1"></script>
+<script src="js/sims.js?v=0.4.1"></script>
+<script src="js/diagrams.js?v=0.4.1"></script>
+<script src="js/chapters.js?v=0.4.1"></script>
+<script src="js/app.js?v=0.4.1"></script>
 </body>
 </html>
