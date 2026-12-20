@@ -148,7 +148,7 @@ const PARTS = {
   legL: { src: 'assets/L_leg.png', ax: 41.5, ay: 10.5, el: [41.5, 215], wr: [41.5, 400] }
 };
 const CHAR_IMG = {}; let CHAR_OK = 0;
-const CHAR_READY = Promise.all(Object.entries(PARTS).map(([n, p]) => new Promise(res => { const im = new Image(); im.onload = () => { CHAR_IMG[n] = im; CHAR_OK++; res(); }; im.onerror = res; im.src = p.src + '?v=0.4.1'; })));
+const CHAR_READY = Promise.all(Object.entries(PARTS).map(([n, p]) => new Promise(res => { const im = new Image(); im.onload = () => { CHAR_IMG[n] = im; CHAR_OK++; res(); }; im.onerror = res; im.src = p.src + '?v=0.4.2'; })));
 /* リグの階層（AEの「親とリンク」）。pivot＝親の中でのアンカーポイントの位置 */
 const RIG = {
   master: { parent: null, pivot: [0, 0] },

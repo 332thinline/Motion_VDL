@@ -37,7 +37,7 @@ function render() {
     if (type === 'color') return `<label class="ctl">${esc(label)}<input type="color" id="p-${k}" data-k="${k}" value="${v}"></label>`;
     return `<label class="ctl">${esc(label)}<span class="v" id="v-${k}">${v}${p[6] || ''}</span><input type="range" id="p-${k}" data-k="${k}" min="${p[3]}" max="${p[4]}" step="${p[5]}" value="${v}"></label>`;
   }).join('');
-  const keypad = sim.keypad ? `<p class="mute" style="margin:0 0 10px;font-size:14px">キー1〜8でシーン切り替え、0で暗転。Resolumeのキーボード操作の練習用プレビューです（MIDIは使いません）。</p><div class="keypad">${CUES.map((q, i) => `<button data-q="${i}"><b>${q.k}</b>${esc(q.name)}</button>`).join('')}<button data-q="-1"><b>0</b>BLACKOUT 暗転</button></div>` : '';
+  const keypad = sim.keypad ? `<p class="mute" style="margin:0 0 10px;font-size:14px">キー1〜8でシーン切り替え、0で暗転。VJソフトのキーボード操作の練習用プレビューです。</p><div class="keypad">${CUES.map((q, i) => `<button data-q="${i}"><b>${q.k}</b>${esc(q.name)}</button>`).join('')}<button data-q="-1"><b>0</b>BLACKOUT 暗転</button></div>` : '';
   const pr = c.practice;
   $('chBody').innerHTML = `
   <div class="hero">
